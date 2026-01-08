@@ -1,24 +1,58 @@
-# README
+# Student CRUD Application (Ruby on Rails)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A simple Student Management System built using Ruby on Rails that allows users to create, view, update, and delete student records with proper validations.
 
-Things you may want to cover:
+## Features
 
-* Ruby version
+- Create new student records
+- View list of all students
+- Edit student details
+- Delete student records
+- Form validations for:
+  - Name (required)
+  - Email (required & unique)
+  - Course (required)
+- User-friendly error messages
 
-* System dependencies
+## Technologies Used
 
-* Configuration
+- Ruby on Rails
+- HTML & ERB
+- SQLite3
+- Git & GitHub
 
-* Database creation
+## Project Purpose
 
-* Database initialization
+This project was created to understand the complete CRUD workflow in Ruby on Rails, including MVC architecture, model validations, and form handling.
 
-* How to run the test suite
+## How to Run the Project
 
-* Services (job queues, cache servers, search engines, etc.)
+1. Clone the repository  
+   `git clone https://github.com/Amandeep7kaur/student-crud-rails.git`
 
-* Deployment instructions
+2. Go to project folder  
+   `cd student-crud-rails`
 
-* ...
+3. Install dependencies  
+   `bundle install`
+
+4. Run migrations  
+   `rails db:migrate`
+
+5. Start server  
+   `rails server`
+
+6. Open browser  
+   `http://localhost:3000`
+
+## Future Improvements
+
+- Add authentication (login/signup)
+- Improve UI with CSS or Bootstrap
+- Add search functionality
+- Deploy application online
+
+## Author
+
+Amandeep Kaur  
+B.Tech Student | Aspiring Developer
