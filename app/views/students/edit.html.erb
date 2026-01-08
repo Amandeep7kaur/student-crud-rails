@@ -1,0 +1,29 @@
+<h1>Edit Student</h1>
+<% if @student.errors.any? %>
+<div style="color: red; font-weight: bold;">
+    <ul>
+        <% @student.errors.full_messages.each do |msg| %>
+        <li><%= msg %></li>
+        <% end %>
+    </ul>
+</div>
+<% end %>
+
+<%= form_with model: @student, local: true do |f| %>
+<p>
+    <%= f.label :name %><br>
+    <%= f.text_field :name %>
+</p>
+
+<p>
+    <%= f.label :email %><br>
+    <%= f.email_field :email %>
+</p>
+
+<p>
+    <%= f.label :course %><br>
+    <%= f.text_field :course %>
+</p>
+
+<%= f.submit "Update" %>
+<% end %>
